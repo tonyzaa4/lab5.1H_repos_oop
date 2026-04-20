@@ -1,0 +1,7 @@
+﻿  Source.cpp
+  LongLong.cpp
+  Money.cpp
+D:\Університет\ООП\ЛР №5\Lab_5.1H\Lab_5.1H\Money.cpp(110,26): warning C4244: 'initializing': conversion from 'double' to '__int64', possible loss of data
+D:\Університет\ООП\ЛР №5\Lab_5.1H\Lab_5.1H\Money.cpp(118,26): warning C4244: 'initializing': conversion from 'double' to '__int64', possible loss of data
+  Generating Code...
+  Lab_5.1H.vcxproj -> D:\Університет\ООП\ЛР №5\Lab_5.1H\x64\Debug\Lab_5.1H.exe

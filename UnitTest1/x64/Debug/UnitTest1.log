@@ -1,0 +1,10 @@
+﻿  pch.cpp
+  UnitTest1.cpp
+D:\Університет\ООП\ЛР №5\Lab_5.1H\Lab_5.1H\Money.cpp(110,26): warning C4244: 'initializing': conversion from 'double' to '__int64', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Університет\ООП\ЛР №5\Lab_5.1H\Lab_5.1H\Money.cpp(118,26): warning C4244: 'initializing': conversion from 'double' to '__int64', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library D:\Університет\ООП\ЛР №5\Lab_5.1H\x64\Debug\UnitTest1.lib and object D:\Університет\ООП\ЛР №5\Lab_5.1H\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> D:\Університет\ООП\ЛР №5\Lab_5.1H\x64\Debug\UnitTest1.dll
